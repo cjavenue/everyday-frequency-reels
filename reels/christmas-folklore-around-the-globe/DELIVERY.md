@@ -70,3 +70,9 @@ Final George track: 81.7% word match (names excluded), 129–169 wpm per line, m
 ## Captions
 - One line, centred at y ≈ 1612, light text with a dark halo.
 - Each line shows for at least 1.45 s. The few short ones are under 25 characters.
+
+## Posting
+- Scheduled: **Wed 16 Dec 2026, 10:00 Sri Lanka time**, TikTok and the Facebook page together (Reel, AI content declared, auto-publish on). Metricool post 450499739.
+- Next free slot: Fri 18 Dec 2026, 10:00.
+- GitHub: https://github.com/cjavenue/everyday-frequency-reels/tree/main/reels/christmas-folklore-around-the-globe
+- Metricool planner: https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=-8771849472320847573
