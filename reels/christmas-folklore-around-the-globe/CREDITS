@@ -1,0 +1,9 @@
+CREDITS — Christmas folklore around the globe (Everyday Frequency, 9:16 reel)
+
+Picture: every image drawn in code (HTML canvas), Gilded Illumination style from the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar). No photos, footage or real people; Santa, saints and folk figures are generic invented drawings.
+Voice: Kokoro v1.0 (kokoro-onnx), voice bm_george, Apache-2.0. Names set in IPA.
+Music and sound effects: original, synthesised in code (waveguide harp, additive organ, recorder, bells, frame drum, filtered noise). No samples.
+Fonts: Uncial Antiqua (Astigmatic, SIL Open Font Licence 1.1); IM FELL English roman and italic (Igino Marini, SIL Open Font Licence 1.1), from github.com/google/fonts.
+Map data: none used.
+Facts: see FACTS.md (sources and dates).
+AI disclosure: visuals, voice and music were made with AI-assisted, code-based tools.
