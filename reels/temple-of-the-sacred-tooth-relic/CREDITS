@@ -1,0 +1,22 @@
+CREDITS — Temple of the Sacred Tooth Relic (Everyday Frequency reel)
+
+Picture
+- All images drawn in code (Python, NumPy, OpenCV, Pillow) in the "Paper-cut Lightbox" style from the Lemo-Opuscar style library
+  (github.com/lemomo-ai/lemo-opuscar, style prompt only; no demo assets used). No photos, footage, maps or third-party artwork.
+- Figures are generic, faceless silhouettes; no real or identifiable people.
+
+Type
+- Cormorant SC and Cormorant Garamond, Christian Thalmann, SIL Open Font License 1.1 (fonts/OFL.txt), via github.com/google/fonts.
+
+Voice
+- Kokoro-82M text-to-speech (kokoro-onnx), voice "bm_george", Apache-2.0 (hexgrad/Kokoro-82M; thewh1teagle/kokoro-onnx). AI-generated narration.
+- Speech checks: CMU PocketSphinx (BSD-2-Clause).
+
+Music and sound
+- Original score composed and rendered in code for this film.
+- Instrument samples: VSCO 2 Community Edition (Versilian Studios, CC0 1.0) — cellos, violins, contrabass, flute, harp, timpani, gong, bass drum;
+  Versilian Community Sample Library VCSL (Versilian Studios, CC0 1.0) — celesta, glockenspiel, frame drum, tubular bells.
+- Foley (paper slides, card taps, switch clicks, shimmer, sea, fire crackle, crowd and night beds) synthesised in code.
+
+Facts
+- See FACTS.md for every claim, its source and date.
