@@ -79,3 +79,9 @@ Foley is made in code: paper slides and card taps for strips, a switch click and
 
 ## Approval cards
 None appeared.
+
+## Posting
+- Scheduled: **Fri 18 Dec 2026, 10:00 Sri Lanka time**, TikTok and the Facebook page together (Reel, AI content declared, auto-publish on, cover frame 96.0 s). Metricool post 453026374.
+- Next free slot: Tue 22 Dec 2026, 10:00.
+- GitHub: https://github.com/cjavenue/everyday-frequency-reels/tree/main/reels/temple-of-the-sacred-tooth-relic
+- Metricool planner: https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=-803757235341016212
