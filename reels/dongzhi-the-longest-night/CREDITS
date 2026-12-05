@@ -1,0 +1,15 @@
+Dongzhi: the longest night (Everyday Frequency, 2026)
+
+Picture: drawn entirely in code (Python paper-lightbox compositor) after the lemo-opuscar "Paper-cut Lightbox" style (github.com/lemomo-ai/lemo-opuscar). No photos, footage, maps or real people.
+
+Voice: Kokoro v1.0 (kokoro-onnx), voice bm_george, Apache-2.0. Pronunciations set as IPA.
+
+Music: original score composed in code.
+  Samples (CC0): VS Chamber Orchestra: Community Edition and Versilian Community Sample Library (Versilian Studios); Karoryfer Samples / sfzinstruments.
+  Instruments: cellos, violas, violins, harp, flute, erhu, dan tranh, glockenspiel, hand chimes, tubular bells, gong, woodblock.
+  Guqin and pipa: physically modelled in code (lemo-opuscar pluck.py).
+Sound effects: synthesised in code (paper, taps, switch clicks, snow, water, fire, brush).
+
+Fonts: Cormorant Garamond (Christian Thalmann, SIL OFL 1.1); Noto Serif SC (Google, SIL OFL 1.1).
+
+Facts and sources: see FACTS.md.
