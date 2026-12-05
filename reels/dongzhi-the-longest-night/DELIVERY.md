@@ -77,3 +77,9 @@ Foley is synthesised: paper slides and card taps for strips, switch clicks and s
 
 ## Approval cards
 None appeared.
+
+## Posting
+- Scheduled: **Tue 22 Dec 2026, 10:00 Sri Lanka time**, which is Dongzhi itself in China. TikTok and the Facebook page together (Reel, AI content declared, auto-publish on, cover frame 93.0 s). Metricool post 455543375.
+- Next free slot: Thu 24 Dec 2026, 10:00.
+- GitHub: https://github.com/cjavenue/everyday-frequency-reels/tree/main/reels/dongzhi-the-longest-night
+- Metricool planner: https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=-9086846331776972311

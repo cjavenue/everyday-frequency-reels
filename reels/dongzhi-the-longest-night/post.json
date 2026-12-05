@@ -8,7 +8,25 @@
   "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-reels/main/reels/dongzhi-the-longest-night/dongzhi-the-longest-night.en-GB.srt",
   "cover_ms": 93000,
   "post_text": "The darkest night of the year is a feast in China 🌙 Tangyuan, ear-shaped dumplings and an 81-petal plum blossom that counts down to spring.\n#dongzhi #wintersolstice #chineseculture #tangyuan #learnontiktok #explained",
-  "facebook": {"type": "REEL", "title": "Why China feasts on the longest night of the year"},
-  "tiktok": {"title": "Why China feasts on the longest night of the year", "privacyOption": "PUBLIC_TO_EVERYONE", "isAigc": true, "autoAddMusic": false},
-  "schedule": {"status": "pending"}
+  "facebook": {
+    "type": "REEL",
+    "title": "Why China feasts on the longest night of the year"
+  },
+  "tiktok": {
+    "title": "Why China feasts on the longest night of the year",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "isAigc": true,
+    "autoAddMusic": false
+  },
+  "schedule": {
+    "status": "scheduled",
+    "dateTime": "2026-12-22T10:00:00",
+    "timezone": "Asia/Colombo",
+    "networks": [
+      "facebook",
+      "tiktok"
+    ],
+    "metricoolPostId": 455543375,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=-9086846331776972311"
+  }
 }
