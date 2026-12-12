@@ -1,0 +1,13 @@
+Theogony: Clash of the Titans — credits
+
+Picture: every frame drawn in code (Python + cairo, OpenCV for grain and dissolves) in the "Mythic Graphic & Geometric Motion"
+  style from CJ's STYLE.md anchor (Lemo-Opuscar framework). All figures, sets and props are original drawings made in code
+  for this film. No photos, footage or AI images. Story and scene plan: CJ's storyboard "Theogony — Clash of the Titans".
+Voice: Kokoro-82M (Apache-2.0), voice bm_fable, British English, via kokoro-onnx (MIT); espeak-ng phonemes (GPL-3.0, tool only),
+  names set as hand-checked IPA.
+Music and sound: original score and effects synthesised in code (numpy/scipy): drones, pads, plucked lyre, bells, taiko-style
+  drums, brass stabs, thunder, wind, chains, birds.
+Fonts: none (the film has no on-screen text).
+Speech check: PocketSphinx (BSD-2-Clause). Loudness: FFmpeg ebur128.
+Story sources: Hesiod, Theogony (tr. H. G. Evelyn-White, 1914, public domain); Apollodorus, Library (tr. J. G. Frazer, 1921).
+AI content: yes, declared on TikTok and Facebook.
