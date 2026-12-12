@@ -1,0 +1,10 @@
+A Day in the Life of a Caveman — credits
+
+Picture: every frame drawn in code (HTML canvas), mid-century gouache style after the anidoodle "Mid-century gouache" recipe
+  (anidoodle by Alex Greenshpun, Apache-2.0, https://github.com/alexgreensh/anidoodle). No photos, footage or AI images.
+Story and scene plan: CJ's storyboard "A Day in the Life of a Caveman"; narration lightly edited.
+Voice: Kokoro-82M (Apache-2.0), voice bm_fable, British English, via kokoro-onnx (MIT).
+Music and sound effects: original, synthesised in code (numpy/scipy). No samples, no licensed music.
+Font: Jost by Indestructible Type (SIL Open Font License 1.1), via @fontsource/jost.
+Speech check: PocketSphinx (BSD-2-Clause). Loudness: pyloudnorm (MIT), FFmpeg ebur128.
+AI content: yes, declared on TikTok and Facebook.
