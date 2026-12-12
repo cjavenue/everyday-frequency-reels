@@ -20,7 +20,16 @@
     "autoAddMusic": false
   },
   "schedule": {
-    "status": "pending",
-    "replaces": "a-day-in-the-life-of-a-caveman (gouache version) in the same slot"
+    "status": "scheduled",
+    "dateTime": "2026-12-24T10:00:00",
+    "timezone": "Asia/Colombo",
+    "networks": [
+      "facebook",
+      "tiktok"
+    ],
+    "metricoolPostId": 464724759,
+    "metricoolUuid": "-8830255606377332376",
+    "replaces": "a-day-in-the-life-of-a-caveman (gouache) video in the same post",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=-8830255606377332376"
   }
 }
