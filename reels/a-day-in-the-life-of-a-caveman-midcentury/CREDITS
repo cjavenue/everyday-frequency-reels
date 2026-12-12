@@ -1,0 +1,14 @@
+A Day in the Life of a Caveman (Mid-century Cartoon version) — credits
+
+Picture: every frame drawn in code (HTML canvas) in the "Mid-century Cartoon" style of the Lemo-Opuscar library
+  (github.com/lemomo-ai/lemo-opuscar; its toon.js drawing engine used as a library). No photos, footage or AI images.
+  The caveman, deer, sets and medallions are original drawings made in code for this film.
+Story and scene plan: CJ's storyboard "A Day in the Life of a Caveman"; narration lightly edited.
+Voice: Kokoro-82M (Apache-2.0), voice bm_fable, British English, via kokoro-onnx (MIT), espeak-ng phonemes (GPL-3.0, tool only).
+Music: original cool-jazz score written for this film, played with sampled instruments:
+  vibraphone, glockenspiel — VCSL (CC0 1.0); flute — VSCO 2 Community Edition (CC0 1.0);
+  jazz double bass (Sneakybass) — Karoryfer Samples (CC0 1.0); bongos — FreePats world percussion (CC0 1.0).
+  Brushes, foley and ambience synthesised in code (numpy/scipy).
+Fonts (SIL Open Font License 1.1): Alfa Slab One (JM Solé), Oleo Script (soytutype), Jost (Indestructible Type).
+Speech check: PocketSphinx (BSD-2-Clause). Loudness: FFmpeg ebur128.
+AI content: yes, declared on TikTok and Facebook.
