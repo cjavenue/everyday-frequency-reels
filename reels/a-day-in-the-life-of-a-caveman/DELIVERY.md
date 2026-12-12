@@ -69,3 +69,9 @@ Sources: English Heritage (2014) · Nautilus, interview with archaeologist Marga
 
 **Pinned comment:**
 Sources: English Heritage, "Did cavemen actually live in caves?" (2014) · Nautilus, "The caveman's home was not a cave" (2014) · Am J Clin Nutr 118(3):549–560 (2023), forager diets · Berna et al., PNAS 2012, fire at Wonderwerk Cave. This is one imagined day; real routines varied by place and period.
+
+## Schedule
+- **Slot:** Thursday 24 December 2026, 10:00 Sri Lanka time, TikTok + Facebook Reel together, auto-publish on, AI content declared. This is 2 working days after the 22 Dec reel. It is the 9th reel in December (18 of 20 network posts).
+- **Next free slot:** Monday 28 December 2026, 10:00 (20 of 20 for December).
+- **Metricool:** https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=-8830255606377332376
+- **App approval cards:** none appeared.

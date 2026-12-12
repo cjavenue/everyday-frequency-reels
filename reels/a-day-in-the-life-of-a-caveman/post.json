@@ -8,7 +8,25 @@
   "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-reels/main/reels/a-day-in-the-life-of-a-caveman/a-day-in-the-life-of-a-caveman.en-GB.srt",
   "cover_ms": 13500,
   "post_text": "No fridge, no clock, no coffee 🔥 One imagined Stone Age day: berries for breakfast, water from the stream and a fire before dark.\n#stoneage #prehistory #history #caveman #learnontiktok #explained",
-  "facebook": { "type": "REEL", "title": "What did a Stone Age day actually look like?" },
-  "tiktok": { "title": "What did a Stone Age day actually look like?", "privacyOption": "PUBLIC_TO_EVERYONE", "isAigc": true, "autoAddMusic": false },
-  "schedule": { "status": "pending" }
+  "facebook": {
+    "type": "REEL",
+    "title": "What did a Stone Age day actually look like?"
+  },
+  "tiktok": {
+    "title": "What did a Stone Age day actually look like?",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "isAigc": true,
+    "autoAddMusic": false
+  },
+  "schedule": {
+    "status": "scheduled",
+    "dateTime": "2026-12-24T10:00:00",
+    "timezone": "Asia/Colombo",
+    "networks": [
+      "facebook",
+      "tiktok"
+    ],
+    "metricoolPostId": 464693067,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=-8830255606377332376"
+  }
 }
