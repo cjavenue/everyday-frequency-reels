@@ -71,7 +71,7 @@ Sources: Hesiod, Theogony (tr. Evelyn-White) · Apollodorus, Library 1.1–1.2, 
 Sources: Hesiod, Theogony lines 116–885 (c. 700 BC, tr. H. G. Evelyn-White) · Apollodorus, Library 1.1–1.2 and 1.6 (tr. J. G. Frazer). The "mustard and wine" detail in some retellings isn't in either; Apollodorus says Metis gave Cronus a drug.
 
 ## Schedule
-- **Slot:** Monday 28 December 2026, 10:00 Sri Lanka time, TikTok + Facebook Reel together, auto-publish on, AI content declared, cover frame 91.0 s. This is the 20th of December's 20 Metricool posts.
+- **Withdrawn 13 Dec 2026 at CJ's request:** the post is now a draft with auto-publish off, so it will not go out. Originally: Monday 28 December 2026, 10:00 Sri Lanka time, TikTok + Facebook Reel together, auto-publish on, AI content declared, cover frame 91.0 s. This is the 20th of December's 20 Metricool posts.
 - **Next free slot:** Friday 1 January 2027, 10:00 (Wednesday 30 December would go over December's limit).
 - **Metricool:** https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=8736590271410751350
 - **App approval cards:** none appeared.

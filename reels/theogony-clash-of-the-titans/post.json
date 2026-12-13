@@ -20,15 +20,16 @@
     "autoAddMusic": false
   },
   "schedule": {
-    "status": "scheduled",
+    "status": "withdrawn",
     "dateTime": "2026-12-28T10:00:00",
     "timezone": "Asia/Colombo",
     "networks": [
       "facebook",
       "tiktok"
     ],
-    "metricoolPostId": 465532635,
+    "metricoolPostId": 465798872,
     "metricoolUuid": "8736590271410751350",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=8736590271410751350"
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=8736590271410751350",
+    "note": "Taken off the schedule 13 Dec 2026 at CJ's request: set to draft, auto-publish off. CJ deletes it in Metricool."
   }
 }
