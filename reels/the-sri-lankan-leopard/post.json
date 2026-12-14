@@ -27,6 +27,20 @@
    "tiktok"
   ],
   "metricoolPostId": 445363471,
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=-658922102136746174"
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=-658922102136746174",
+  "result": {
+   "tiktok": {
+    "status": "published",
+    "dateTime": "2026-12-14T10:00:00",
+    "url": "https://www.tiktok.com/@everyday.frequenc1/video/7719013369688395014"
+   },
+   "facebook": {
+    "status": "published",
+    "dateTime": "2026-12-14T15:15:00",
+    "url": "https://facebook.com/reel/1414791767394883",
+    "metricoolPostId": 467352632,
+    "note": "10:00 attempt failed with Facebook ProcessingFailedError (code 400, not retriable); re-posted Facebook alone with the same file and it published"
+   }
+  }
  }
 }
