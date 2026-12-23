@@ -76,3 +76,6 @@ Sources: English Heritage, "Did cavemen actually live in caves?" (2014) · Nauti
 - **Next free slot:** Monday 28 December 2026, 10:00 (the last 2 of December's 20).
 - **Metricool:** https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=-8830255606377332376
 - **App approval cards:** none appeared.
+
+## Update 23 Dec 2026: cancelled
+At CJ's request this reel will not post. The 24 Dec post is now a draft with auto-publish off (Metricool post 482588101), so nothing goes out. The 24 Dec 10:00 slot is free for the next reel. The video files stay in this folder.

@@ -20,16 +20,18 @@
     "autoAddMusic": false
   },
   "schedule": {
-    "status": "scheduled",
+    "status": "cancelled",
     "dateTime": "2026-12-24T10:00:00",
     "timezone": "Asia/Colombo",
     "networks": [
       "facebook",
       "tiktok"
     ],
-    "metricoolPostId": 464724759,
+    "metricoolPostId": 482588101,
     "metricoolUuid": "-8830255606377332376",
     "replaces": "a-day-in-the-life-of-a-caveman (gouache) video in the same post",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=-8830255606377332376"
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=-8830255606377332376",
+    "cancelledOn": "2026-12-23",
+    "note": "Cancelled at CJ's request. The Metricool post was turned into a draft (auto-publish off) because this connector can't delete posts. The 24 Dec 10:00 slot is free for the next reel; the draft in the planner does not count as taken."
   }
 }
