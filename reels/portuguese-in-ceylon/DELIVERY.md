@@ -69,6 +69,6 @@ The recogniser could not confirm these words:
 152.8 MB, re-encoded in two passes to 92.7 MB (1080×1920, 30 fps, same audio).
 
 ## Schedule
-- **Slot:** Thursday 24 December 2026, 10:00 Sri Lanka time, TikTok and Facebook Reel together, auto-publish on, AI content declared. Metricool 482680626.
+- **Slot:** Thursday 24 December 2026, 10:00 Sri Lanka time, TikTok and Facebook Reel together, auto-publish on, AI content declared. Metricool 482704819.
 - **Next free slot:** Friday 1 January 2027, 10:00 (28 and 30 December would go over December's 20-post limit).
 - **Metricool:** https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=7574883074454930221
