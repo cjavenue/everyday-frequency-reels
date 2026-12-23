@@ -34,6 +34,7 @@ Sources ⛵ Codrington, A Short History of Ceylon (1580 donation, Jaffna 1619, R
 - **Sensitive scenes:** the temple fire has no sacred images, and the battle shows no injuries.
 - **Transitions:** every scene change is a 0.64 s eased dissolve.
 - **Captions:** separate .srt only.
+- **Revision (23 Dec):** at CJ's request the faces were redrawn. The first version had two noses on each face (one in the outline, one inside); the outline nose was removed and the middle one kept. Story, voice, music and timing are unchanged.
 
 ## Voice
 **bm_george** (British male, Kokoro): warm and steady for history, and the clearest in the speech check.
