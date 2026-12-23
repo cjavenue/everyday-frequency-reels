@@ -19,6 +19,14 @@
     "autoAddMusic": false
   },
   "schedule": {
-    "status": "pending"
+    "status": "scheduled",
+    "dateTime": "2027-01-01T10:00:00",
+    "timezone": "Asia/Colombo",
+    "networks": [
+      "facebook",
+      "tiktok"
+    ],
+    "metricoolPostId": 483016077,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=4271103007200527293"
   }
 }

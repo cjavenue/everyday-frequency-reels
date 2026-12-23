@@ -29,3 +29,11 @@ Sources: 2 million pilgrims a year and 81% endemic amphibians (UNESCO, 2010) · 
 - Voice: bm_george, the clearest of four on the same offline recogniser: george 0.778, fable 0.756, emma 0.631, isabella 0.608. Final track 0.743.
 - Pace: 137 to 157 wpm per line. 2.1 s of near-silence at 1:06 before the two million line.
 - Captions are in the .srt only.
+
+## Audio and file
+-14.0 LUFS, true peak -1.8 dBFS on the final MP4. Voice about 11 dB above the music. 95.8 MB, no re-encode needed. No blank frames.
+
+Worth a listen (the recogniser misheard these; the phonemes look right): 0:08 Sri Pada, 0:13 Buddhists, 0:17 Hindus and Shiva, 0:32 Ibn Battuta, 0:38 five and a half thousand steps.
+
+## Schedule
+Fri 1 Jan 2027, 10:00 Sri Lanka time, TikTok + Facebook Reel (Metricool 483016077). Next free slot: Tue 5 Jan 2027, 10:00.
