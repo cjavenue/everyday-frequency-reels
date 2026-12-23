@@ -1,0 +1,22 @@
+CREDITS: The Portuguese in Ceylon (Everyday Frequency reel)
+
+Picture
+- All images drawn in code (Python, cairo, OpenCV) in the Kandyan temple-mural look of CJ's "sri-lankan-ancient-art" skill (Kandyan Mural Red palette).
+  Stylised interpretation: costumes, crowns and buildings are not archaeological reconstructions. No photos, footage or third-party artwork.
+- Figures are generic drawn types, not portraits. Rulers are shown symbolically.
+- Map outlines: Natural Earth (public domain) via the world-atlas package (ISC licence).
+
+Type
+- Abhaya Libre ExtraBold, Mooniak (Sri Lanka), SIL Open Font License 1.1.
+
+Voice
+- Kokoro-82M text-to-speech (kokoro-onnx), voice "bm_george", Apache-2.0. AI-generated narration.
+- Speech checks: CMU PocketSphinx (BSD-2-Clause).
+
+Music and sound
+- Original score composed and rendered in code for this film.
+- Instrument samples: VSCO 2 Community Edition and Versilian Community Sample Library (Versilian Studios, CC0 1.0): cellos, violas, violins, dan tranh, strumstick, harp, tenor recorder, frame drums, darbuka, bass drum, timpani, gong, tubular bells.
+- Effects (sea, wind, cannon, pen, fire, bread crust, brush taps) made in code.
+
+Facts
+- See FACTS.md.
