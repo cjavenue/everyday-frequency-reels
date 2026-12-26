@@ -1,6 +1,6 @@
 # Sri Lanka's first king: delivery pack
 
-**Schedule:** approved by CJ on 24 Dec 2026 for Tuesday 5 January 2027, 10:00 Sri Lanka time, TikTok and Facebook Reel together. Next free slot: Thursday 7 January 2027, 10:00.
+**Schedule:** uploaded manually by CJ (confirmed 26 Dec 2026) and taken off the Metricool schedule. The Metricool post is a draft with auto-publish off.
 
 **Film:** sri-lankas-first-king.mp4 · 1080×1920 · 30 fps · H.264/AAC · 94.4 s · 93.4 MB
 **Captions:** sri-lankas-first-king.en-GB.srt (30 one-line cues, not burned in)

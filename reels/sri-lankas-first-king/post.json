@@ -19,14 +19,15 @@
     "autoAddMusic": false
   },
   "schedule": {
-    "status": "scheduled",
-    "dateTime": "2027-01-05T10:00:00",
+    "status": "published_manually_by_cj",
+    "dateTime": null,
     "timezone": "Asia/Colombo",
     "networks": [
       "facebook",
       "tiktok"
     ],
-    "metricoolPostId": 483629799,
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=-6585466041849198191"
+    "metricoolPostId": 486574748,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=-6585466041849198191",
+    "note": "Uploaded manually by CJ. The Metricool post is now a draft with auto-publish off."
   }
 }
