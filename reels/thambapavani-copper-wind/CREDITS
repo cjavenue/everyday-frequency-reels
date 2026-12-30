@@ -1,0 +1,7 @@
+Voice: Kokoro-82M, voice bm_george (Apache-2.0), synthetic voice
+Music and sound effects: original, synthesised in code for this film
+Pictures: original 3D scenes built in code (Blender as a Python module, Three.js, MIT)
+Fonts: Inter (SIL Open Font License 1.1)
+Coastline: Natural Earth via world-atlas (public domain data; package ISC)
+Video encoding: FFmpeg / x264
+AI content: script, pictures and voice were made with AI tools
