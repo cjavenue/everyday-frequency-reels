@@ -19,14 +19,16 @@
     "autoAddMusic": false
   },
   "schedule": {
-    "status": "scheduled",
-    "dateTime": "2027-01-01T10:00:00",
+    "status": "published",
+    "dateTime": "2026-12-30T15:30:00",
     "timezone": "Asia/Colombo",
     "networks": [
       "facebook",
       "tiktok"
     ],
-    "metricoolPostId": 483016077,
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=4271103007200527293"
+    "metricoolPostId": 493796871,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8314858&openWithPostUuid=4271103007200527293",
+    "facebook_url": "https://facebook.com/reel/1224813896557067",
+    "tiktok_url": "https://www.tiktok.com/@everyday.frequenc1/video/7725035999906254081"
   }
 }

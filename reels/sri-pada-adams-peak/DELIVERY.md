@@ -36,4 +36,4 @@ Sources: 2 million pilgrims a year and 81% endemic amphibians (UNESCO, 2010) · 
 Worth a listen (the recogniser misheard these; the phonemes look right): 0:08 Sri Pada, 0:13 Buddhists, 0:17 Hindus and Shiva, 0:32 Ibn Battuta, 0:38 five and a half thousand steps.
 
 ## Schedule
-Fri 1 Jan 2027, 10:00 Sri Lanka time, TikTok + Facebook Reel (Metricool 483016077). Next free slot: Tue 5 Jan 2027, 10:00.
+Published Wed 30 Dec 2026, 15:30 Sri Lanka time, on TikTok and Facebook at CJ's request (Metricool 493796871). Next free slot: Fri 1 Jan 2027, 10:00.
